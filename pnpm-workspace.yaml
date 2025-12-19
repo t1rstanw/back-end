@@ -1,0 +1,6 @@
+ignoredBuiltDependencies:
+  - '@nestjs/core'
+  - esbuild
+
+onlyBuiltDependencies:
+  - argon2
