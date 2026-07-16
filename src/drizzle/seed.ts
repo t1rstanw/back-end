@@ -27,7 +27,7 @@ async function seedAnimes() {
   await db.insert(schema.animes).values([
     {
       id: 1,
-      title: 'Mid clover',
+      title: 'black clover',
       studio: 'studio pierrot',
       rating: 1,
     },
@@ -39,7 +39,7 @@ async function seedAnimes() {
     },
     {
       id: 3,
-      title: 'peaksaw man',
+      title: 'chainsaw man',
       studio: 'mappa',
       rating: 4,
     },
